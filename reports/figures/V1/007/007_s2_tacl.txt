@@ -1,0 +1,3 @@
+Complementary five-class emotion readout summaries across three checkpoints and five sampled layers. Upper panels show saved within-language and fixed-readout cross-language macro-F1 means; lower panels compare mean recall of each emotion at model-specific middle layers. Shared source examples underlie all conditions. Points are descriptive saved aggregates, without additional inferential intervals.
+
+ALT TEXT: Six panels: upper row contains model-specific solid within-language and dashed cross-language macro-F1 trajectories at five sampled layers. Lower row connects within-language circles and cross-language squares for five emotion classes; relative positions can be compared on the same recall axis.

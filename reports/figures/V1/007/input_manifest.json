@@ -1,0 +1,317 @@
+{
+  "dataset_version": "nllb_direct_v1",
+  "plan": "Final Publication Exhibit Plan V2 / 8 December 2026",
+  "figure_keys": [
+    "F1",
+    "F2",
+    "F3",
+    "S1",
+    "S2",
+    "S3",
+    "S4",
+    "S5"
+  ],
+  "notebook_only_markdown_tables": [
+    "C1",
+    "T1",
+    "C2",
+    "T2",
+    "C3",
+    "ST1"
+  ],
+  "source_files": [
+    {
+      "key": "corpus_contrast",
+      "relative_path": "data/results/nllb_direct_v1/corpus_conditioned_robustness/v1/uncertainty/corpus_contrast_uncertainty.csv",
+      "sha256": "afc1826f118dc27c27b4b33934fd09f1e9734f6b1ed140b33ef9fb1a21dd01c8",
+      "size_bytes": 3190
+    },
+    {
+      "key": "corpus_uncertainty",
+      "relative_path": "data/results/nllb_direct_v1/corpus_conditioned_robustness/v1/uncertainty/corpus_conditioned_uncertainty.csv",
+      "sha256": "e2a818d218cca8127d9f04ef36f584d6b61dbc830ef741f251ef7d9e987c03d6",
+      "size_bytes": 92526
+    },
+    {
+      "key": "depth",
+      "relative_path": "data/results/nllb_direct_v1/cross_architecture/full/full_precision/depth_summary.csv",
+      "sha256": "d63839e88b12983e01eef5beafd92658ccb177f17181f99b2acb95c57f384ada",
+      "size_bytes": 6106
+    },
+    {
+      "key": "direction",
+      "relative_path": "data/results/nllb_direct_v1/cross_architecture/full/full_precision/direction_summary.csv",
+      "sha256": "7d3cea21b91c7c5f4c01120092db8c09435ee3d6e0882161a1c0237d6aba59d0",
+      "size_bytes": 42664
+    },
+    {
+      "key": "geometry_gemma_L0",
+      "relative_path": "data/results/nllb_direct_v1/geometry/pca95_matched_v1/gemma/layer_00_silhouettes.csv",
+      "sha256": "0f535456cb1b832169cb81539eaa35cafb38bcd670e37b4006187ccc78365c13",
+      "size_bytes": 2093
+    },
+    {
+      "key": "geometry_gemma_L16",
+      "relative_path": "data/results/nllb_direct_v1/geometry/pca95_matched_v1/gemma/layer_16_silhouettes.csv",
+      "sha256": "dbefcdcefdbe404314e2374168fb3910d354e0e7859e29f46f5dc790fa90f97c",
+      "size_bytes": 2512
+    },
+    {
+      "key": "geometry_gemma_L25",
+      "relative_path": "data/results/nllb_direct_v1/geometry/pca95_matched_v1/gemma/layer_25_silhouettes.csv",
+      "sha256": "0e9f0d377fdc95e1c3c64bc0437223b8aecc4391f413b7179d4f85995310502c",
+      "size_bytes": 2489
+    },
+    {
+      "key": "geometry_gemma_L33",
+      "relative_path": "data/results/nllb_direct_v1/geometry/pca95_matched_v1/gemma/layer_33_silhouettes.csv",
+      "sha256": "e7750b1521d5584e57615a4239f8a077abd34d08fe91dbcb79a7c99b8cfca52f",
+      "size_bytes": 2117
+    },
+    {
+      "key": "geometry_gemma_L8",
+      "relative_path": "data/results/nllb_direct_v1/geometry/pca95_matched_v1/gemma/layer_08_silhouettes.csv",
+      "sha256": "015b9b70c630fec43cee3cb6b8a6936269290a33407220336e4f72cf251c21b0",
+      "size_bytes": 2498
+    },
+    {
+      "key": "geometry_llama_L0",
+      "relative_path": "data/results/nllb_direct_v1/geometry/pca95_matched_v1/llama/layer_00_silhouettes.csv",
+      "sha256": "b66fe89f81e09264145bc4d9c2b1c479999071bac4ed25aa29bcd842de3f2d06",
+      "size_bytes": 2091
+    },
+    {
+      "key": "geometry_llama_L14",
+      "relative_path": "data/results/nllb_direct_v1/geometry/pca95_matched_v1/llama/layer_14_silhouettes.csv",
+      "sha256": "652c103e815c5787f1a23174d6ba5988a62d5c7451ed09960bdd1e34a8edc030",
+      "size_bytes": 2495
+    },
+    {
+      "key": "geometry_llama_L20",
+      "relative_path": "data/results/nllb_direct_v1/geometry/pca95_matched_v1/llama/layer_20_silhouettes.csv",
+      "sha256": "fed004e753fe9759785c1fc60c1bb9a49600b8a5ef3ee62673f7a608f90b4b8e",
+      "size_bytes": 2492
+    },
+    {
+      "key": "geometry_llama_L27",
+      "relative_path": "data/results/nllb_direct_v1/geometry/pca95_matched_v1/llama/layer_27_silhouettes.csv",
+      "sha256": "a073ebb642ab4211bf2e9987cfd7356bce5ad4b75192699446446616cc4e01e0",
+      "size_bytes": 2117
+    },
+    {
+      "key": "geometry_llama_L7",
+      "relative_path": "data/results/nllb_direct_v1/geometry/pca95_matched_v1/llama/layer_07_silhouettes.csv",
+      "sha256": "1a89fc564826372a90101f355ae724c2f4c724bc8bf3c4b3788d72f2fb7fc6ea",
+      "size_bytes": 2490
+    },
+    {
+      "key": "geometry_qwen_L0",
+      "relative_path": "data/results/nllb_direct_v1/geometry/pca95_matched_v1/qwen/layer_00_silhouettes.csv",
+      "sha256": "de00518a2bd2b150e1ab953a2e26256634b318d5477b771167d015cc7af10e09",
+      "size_bytes": 2061
+    },
+    {
+      "key": "geometry_qwen_L18",
+      "relative_path": "data/results/nllb_direct_v1/geometry/pca95_matched_v1/qwen/layer_18_silhouettes.csv",
+      "sha256": "8a685c0e4e50886b4c59075c1596761af98b697c3e38dc343fdcd34f1eae9040",
+      "size_bytes": 2467
+    },
+    {
+      "key": "geometry_qwen_L26",
+      "relative_path": "data/results/nllb_direct_v1/geometry/pca95_matched_v1/qwen/layer_26_silhouettes.csv",
+      "sha256": "3bb28f4da5bb89d745086be9101780edf3200fc46ea7a2d34cb6b54eebd7689f",
+      "size_bytes": 2468
+    },
+    {
+      "key": "geometry_qwen_L35",
+      "relative_path": "data/results/nllb_direct_v1/geometry/pca95_matched_v1/qwen/layer_35_silhouettes.csv",
+      "sha256": "898240fd997e82436c37b7c6dfb7332b37b7511afe7cb078c19debb0c121c4a3",
+      "size_bytes": 2087
+    },
+    {
+      "key": "geometry_qwen_L9",
+      "relative_path": "data/results/nllb_direct_v1/geometry/pca95_matched_v1/qwen/layer_09_silhouettes.csv",
+      "sha256": "66479db3bba0c7c0c737df9933bb1fd4c57711fd1efccacb325b0bc0a97aa7af",
+      "size_bytes": 2451
+    },
+    {
+      "key": "groups_gemma",
+      "relative_path": "data/results/nllb_direct_v1/corpus_conditioned_robustness/v1/sensitivity/group_aware_transfer_comparison_gemma.csv",
+      "sha256": "6bd325adb1997e989b5b4dbbe65292813e2c9a913b8ee76a37987989fe5d979d",
+      "size_bytes": 12143
+    },
+    {
+      "key": "groups_llama",
+      "relative_path": "data/results/nllb_direct_v1/corpus_conditioned_robustness/v1/sensitivity/group_aware_transfer_comparison_llama.csv",
+      "sha256": "3a218bf2f3afc13994d83523c19984a579b4a04fa13aeb2abe9a818251d00baa",
+      "size_bytes": 12176
+    },
+    {
+      "key": "groups_qwen",
+      "relative_path": "data/results/nllb_direct_v1/corpus_conditioned_robustness/v1/sensitivity/group_aware_transfer_comparison_qwen.csv",
+      "sha256": "2a431d2e99974cff0e921e32eaee3f38036811633f14f24a5019245db38fcfe1",
+      "size_bytes": 12110
+    },
+    {
+      "key": "label_coverage",
+      "relative_path": "data/results/nllb_direct_v1/corpus_conditioned_robustness/v1/provenance/raw_label_coverage_by_corpus.csv",
+      "sha256": "aa481c1800097108d5b5290f338a4658cd462f01ae1a563045e563b340fece2e",
+      "size_bytes": 3151
+    },
+    {
+      "key": "raw_bins",
+      "relative_path": "data/results/nllb_direct_v1/corpus_conditioned_robustness/v1/provenance/selected_bin_constituents_by_corpus.csv",
+      "sha256": "14f91c07a277cbc396edc28cfd94464e4b9852913e7feb2b1b2b9e567854b995",
+      "size_bytes": 12034
+    },
+    {
+      "key": "s2_recall",
+      "relative_path": "data/results/nllb_direct_v1/cross_architecture/full/full_precision/middle_layer_class_recall.csv",
+      "sha256": "f0aec915f6d49f3cc520508b2241369cb677b3f7e57f280b2095e38f6f6397d1",
+      "size_bytes": 2863
+    },
+    {
+      "key": "s5_predictions_gemma",
+      "relative_path": "data/results/nllb_direct_v1/kemofact_upstream_english_sensitivity/v1/source_cv_predictions_gemma.csv.gz",
+      "sha256": "b41a1b62caad22ec7387d5f90d01490eca20b0ca7f4b3a414bd594c56f3bed76",
+      "size_bytes": 179305
+    },
+    {
+      "key": "s5_predictions_llama",
+      "relative_path": "data/results/nllb_direct_v1/kemofact_upstream_english_sensitivity/v1/source_cv_predictions_llama.csv.gz",
+      "sha256": "4597f22aa7db53ecc4a9173f6751acdce2e48fc8ec2b798073fdf0ce52dc4b31",
+      "size_bytes": 178793
+    },
+    {
+      "key": "s5_predictions_qwen",
+      "relative_path": "data/results/nllb_direct_v1/kemofact_upstream_english_sensitivity/v1/source_cv_predictions_qwen.csv.gz",
+      "sha256": "fa9c061f054d4ce16c17c28b409042333c16f952bb7c1c3bb3fa3122a42fd7de",
+      "size_bytes": 179525
+    },
+    {
+      "key": "st1_duplicates",
+      "relative_path": "data/results/nllb_direct_v1/corpus_conditioned_robustness/v1/sensitivity/duplicate_aware_transfer_comparison_llama_normalised.csv",
+      "sha256": "e9dc74c727c81abd3c582466e37e423459fcd8ce4495ea1c5e9eea0548da300b",
+      "size_bytes": 17260
+    },
+    {
+      "key": "st1_genuine",
+      "relative_path": "data/results/nllb_direct_v1/crosslingual_probe_transfer/llama/matched_language_activation/full/full_precision/probe_transfer_folds.csv",
+      "sha256": "790281fcb6945e628eba06d095a1ffa7a694d841f251b563fce930170ed02642",
+      "size_bytes": 100037
+    },
+    {
+      "key": "st1_input_lang_gemma",
+      "relative_path": "data/results/nllb_direct_v1/crosslingual_probe_transfer/gemma/matched_language_activation/full/full_precision/input_language_folds.csv",
+      "sha256": "fbdccc7ad271b5e13365da9876b42efa339365358c0f9d71251c602785bd75f7",
+      "size_bytes": 548
+    },
+    {
+      "key": "st1_input_lang_llama",
+      "relative_path": "data/results/nllb_direct_v1/crosslingual_probe_transfer/llama/matched_language_activation/full/full_precision/input_language_folds.csv",
+      "sha256": "2ff1240b38ad82b3e647caab8accbc99a009746048bdc44fbcdc256c648e8225",
+      "size_bytes": 587
+    },
+    {
+      "key": "st1_input_lang_qwen",
+      "relative_path": "data/results/nllb_direct_v1/crosslingual_probe_transfer/qwen/matched_language_activation/full/full_precision/input_language_folds.csv",
+      "sha256": "ba6ef4345b7f142784d7d4c9537ecd9fbef12ff6c264ed14d52a52db5e942b98",
+      "size_bytes": 585
+    },
+    {
+      "key": "st1_lexical_corpus",
+      "relative_path": "data/results/nllb_direct_v1/controls/tfidf_source_corpus_folds.csv",
+      "sha256": "8dc2d96258ce249f252e852820ac4977aff0a3d7e5b54f6fb3f401168b3d9524",
+      "size_bytes": 1347
+    },
+    {
+      "key": "st1_reproduction_gemma",
+      "relative_path": "data/results/nllb_direct_v1/corpus_conditioned_robustness/v1/predictions/baseline_reproduction_checks_gemma.csv",
+      "sha256": "6a942d016090e67525f63d1b100cb8dccd1455e9ff674df3a645633e903d6c9e",
+      "size_bytes": 332
+    },
+    {
+      "key": "st1_reproduction_llama",
+      "relative_path": "data/results/nllb_direct_v1/corpus_conditioned_robustness/v1/predictions/baseline_reproduction_checks_llama.csv",
+      "sha256": "f674a3c70986e4ddcb98abff8badfa3da919766f6d3052c39aaaf19117740813",
+      "size_bytes": 334
+    },
+    {
+      "key": "st1_reproduction_qwen",
+      "relative_path": "data/results/nllb_direct_v1/corpus_conditioned_robustness/v1/predictions/baseline_reproduction_checks_qwen.csv",
+      "sha256": "c0e07d3edef566465832f5681ebcd76415d97cf66a43eb8784cae55c1b322202",
+      "size_bytes": 327
+    },
+    {
+      "key": "st1_shuffle",
+      "relative_path": "data/results/nllb_direct_v1/controls/shuffled_emotion_llama_full_full_precision.csv",
+      "sha256": "556125d33f4eca3c925afee03c4a5d6a17be07fd85533916a37ff9f79d308c10",
+      "size_bytes": 4513
+    },
+    {
+      "key": "text_baseline",
+      "relative_path": "data/results/nllb_direct_v1/corpus_conditioned_robustness/v1/sensitivity/text_only_emotion_baseline_folds.csv",
+      "sha256": "4b8fbe4463b4de2237298c91ea90262919ffb9ad795aaba843d87e77bd7f0a81",
+      "size_bytes": 4607
+    },
+    {
+      "key": "version_boot_gemma",
+      "relative_path": "data/results/nllb_direct_v1/kemofact_upstream_english_sensitivity/v1/paired_bootstrap_gemma.csv",
+      "sha256": "8ed608bea6d1b3f01e5ad64cf52316a4d85631da3c31903de412dc5ff647b910",
+      "size_bytes": 2189
+    },
+    {
+      "key": "version_boot_llama",
+      "relative_path": "data/results/nllb_direct_v1/kemofact_upstream_english_sensitivity/v1/paired_bootstrap_llama.csv",
+      "sha256": "5b894ae5fd9e44034ac0b529479d2e73110092016eaae6c9c7bb33b9a009e800",
+      "size_bytes": 2195
+    },
+    {
+      "key": "version_boot_qwen",
+      "relative_path": "data/results/nllb_direct_v1/kemofact_upstream_english_sensitivity/v1/paired_bootstrap_qwen.csv",
+      "sha256": "4ae333a2032bed427e9e1c67f1e4bfc27ec9743dc24081d113aa09064a6bd589",
+      "size_bytes": 2176
+    },
+    {
+      "key": "version_matrix_gemma",
+      "relative_path": "data/results/nllb_direct_v1/kemofact_upstream_english_sensitivity/v1/source_cv_direction_summary_gemma.csv",
+      "sha256": "239bd9b751d42ff33ce42f130276923e21cd92ec0077136a6976097113427b57",
+      "size_bytes": 921
+    },
+    {
+      "key": "version_matrix_llama",
+      "relative_path": "data/results/nllb_direct_v1/kemofact_upstream_english_sensitivity/v1/source_cv_direction_summary_llama.csv",
+      "sha256": "a5e1ef137eeb6cb617df8228271504ac376ed53a10dc09d58930600ddfaf1910",
+      "size_bytes": 924
+    },
+    {
+      "key": "version_matrix_qwen",
+      "relative_path": "data/results/nllb_direct_v1/kemofact_upstream_english_sensitivity/v1/source_cv_direction_summary_qwen.csv",
+      "sha256": "835633e42703866940c7b2986eb30b5800e3586d5e6d29811afd278fc7998f3a",
+      "size_bytes": 912
+    }
+  ],
+  "figure_metadata": {
+    "F1": "Five-layer within/cross emotion accuracy",
+    "F2": "Corpus-conditioned cross accuracy; stored cluster intervals",
+    "F3": "KEmoFact text-version matrices; stored paired intervals",
+    "S1": "Directed training/test language matrix",
+    "S2": "Saved macro-F1 profiles and class recall",
+    "S3": "PCA95 source-corpus silhouettes; observed min-max is not CI",
+    "S4": "Four-class original-source decoding at middle layers",
+    "S5": "Paired per-class correctness differences and stored macro-F1 intervals"
+  },
+  "units": {
+    "F1": "%",
+    "F2": "% / pp",
+    "F3": "% / pp",
+    "S1": "%",
+    "S2": "%",
+    "S3": "silhouette",
+    "S4": "%",
+    "S5": "pp"
+  },
+  "uncertainty": "F2 uses frozen corpus-cluster uncertainty; F3/S5 use frozen paired-source bootstrap where applicable; other means and class effects are descriptive.",
+  "accessibility_qa": "Grayscale and CVD preview PNGs generated; manual final-size inspection required. No automated pass claimed.",
+  "no_table_file_exports": true
+}

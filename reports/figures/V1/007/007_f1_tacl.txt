@@ -1,0 +1,3 @@
+Held-out five-class harmonised emotion accuracy at five sampled relative-depth locations in each frozen checkpoint. Four within-language diagonals use separately fitted probes; twelve off-diagonal language directions retain the fitted readout and training-only standardisation. Means are descriptive and share source UIDs; the dotted line denotes 20% nominal chance.
+
+ALT TEXT: Three panels compare dark solid within-language emotion accuracy curves against differently coloured dashed fixed-readout cross-language curves across five sampled model depths. The within-language curve remains higher and cross-language accuracy peaks around the middle depths.

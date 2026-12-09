@@ -1,0 +1,46 @@
+model,contrast,contrast_label,emotion,n_sources,recall_delta_pp,panel,metric,new_train_condition,new_test_condition,reference_train_condition,reference_test_condition,difference_new_minus_reference,ci_low,ci_high,n_bootstrap,seed,resampling_unit,difference_new_minus_reference_pp,ci_low_pp,ci_high_pp
+llama,joint_english,Joint EN: U→U − S→S,anger/fear,907,8.599779492833518,class_recall,,,,,,,,,,,,,,
+llama,joint_english,Joint EN: U→U − S→S,joy,907,6.284454244762955,class_recall,,,,,,,,,,,,,,
+llama,joint_english,Joint EN: U→U − S→S,neutral,907,6.174200661521499,class_recall,,,,,,,,,,,,,,
+llama,joint_english,Joint EN: U→U − S→S,sad,907,6.284454244762955,class_recall,,,,,,,,,,,,,,
+llama,joint_english,Joint EN: U→U − S→S,surprise,907,5.512679162072767,class_recall,,,,,,,,,,,,,,
+llama,korean_test,Korean test: U→K − S→K,anger/fear,907,2.8665931642778393,class_recall,,,,,,,,,,,,,,
+llama,korean_test,Korean test: U→K − S→K,joy,907,22.381477398015434,class_recall,,,,,,,,,,,,,,
+llama,korean_test,Korean test: U→K − S→K,neutral,907,12.78941565600882,class_recall,,,,,,,,,,,,,,
+llama,korean_test,Korean test: U→K − S→K,sad,907,-17.30981256890849,class_recall,,,,,,,,,,,,,,
+llama,korean_test,Korean test: U→K − S→K,surprise,907,-19.514884233737597,class_recall,,,,,,,,,,,,,,
+qwen,joint_english,Joint EN: U→U − S→S,anger/fear,907,8.26901874310915,class_recall,,,,,,,,,,,,,,
+qwen,joint_english,Joint EN: U→U − S→S,joy,907,4.740904079382579,class_recall,,,,,,,,,,,,,,
+qwen,joint_english,Joint EN: U→U − S→S,neutral,907,5.953693495038589,class_recall,,,,,,,,,,,,,,
+qwen,joint_english,Joint EN: U→U − S→S,sad,907,6.39470782800441,class_recall,,,,,,,,,,,,,,
+qwen,joint_english,Joint EN: U→U − S→S,surprise,907,6.945975744211687,class_recall,,,,,,,,,,,,,,
+qwen,korean_test,Korean test: U→K − S→K,anger/fear,907,-7.166482910694598,class_recall,,,,,,,,,,,,,,
+qwen,korean_test,Korean test: U→K − S→K,joy,907,22.160970231532527,class_recall,,,,,,,,,,,,,,
+qwen,korean_test,Korean test: U→K − S→K,neutral,907,9.812568908489526,class_recall,,,,,,,,,,,,,,
+qwen,korean_test,Korean test: U→K − S→K,sad,907,14.884233737596473,class_recall,,,,,,,,,,,,,,
+qwen,korean_test,Korean test: U→K − S→K,surprise,907,-18.5226019845645,class_recall,,,,,,,,,,,,,,
+gemma,joint_english,Joint EN: U→U − S→S,anger/fear,907,5.843439911797133,class_recall,,,,,,,,,,,,,,
+gemma,joint_english,Joint EN: U→U − S→S,joy,907,9.151047409040794,class_recall,,,,,,,,,,,,,,
+gemma,joint_english,Joint EN: U→U − S→S,neutral,907,6.835722160970231,class_recall,,,,,,,,,,,,,,
+gemma,joint_english,Joint EN: U→U − S→S,sad,907,8.599779492833518,class_recall,,,,,,,,,,,,,,
+gemma,joint_english,Joint EN: U→U − S→S,surprise,907,3.197353914002205,class_recall,,,,,,,,,,,,,,
+gemma,korean_test,Korean test: U→K − S→K,anger/fear,907,-27.342888643880926,class_recall,,,,,,,,,,,,,,
+gemma,korean_test,Korean test: U→K − S→K,joy,907,11.245865490628445,class_recall,,,,,,,,,,,,,,
+gemma,korean_test,Korean test: U→K − S→K,neutral,907,-23.15325248070562,class_recall,,,,,,,,,,,,,,
+gemma,korean_test,Korean test: U→K − S→K,sad,907,31.97353914002205,class_recall,,,,,,,,,,,,,,
+gemma,korean_test,Korean test: U→K − S→K,surprise,907,2.2050716648291067,class_recall,,,,,,,,,,,,,,
+llama,both_english_changed,,,4535,,macro_f1,macro_f1,upstream_english,upstream_english,saved_english,saved_english,0.0658690065429364,0.0515067260636324,0.0796652678930672,5000.0,20261106.0,paired_source_stratified,6.58690065429364,5.15067260636324,7.96652678930672
+llama,saved_train_test_changed,,,4535,,macro_f1,macro_f1,saved_english,upstream_english,saved_english,saved_english,0.0437564129840774,0.0305919355129393,0.0564735897707254,5000.0,20261107.0,paired_source_stratified,4.375641298407739,3.05919355129393,5.64735897707254
+llama,english_train_changed,,,4535,,macro_f1,macro_f1,upstream_english,saved_english,saved_english,saved_english,0.0062090210321924,-0.0064162914472009,0.0190834579250405,5000.0,20261108.0,paired_source_stratified,0.62090210321924,-0.64162914472009,1.9083457925040501
+llama,korean_train_test_changed,,,4535,,macro_f1,macro_f1,korean,upstream_english,korean,saved_english,0.0461120128654108,0.0328494238761631,0.059623699918267,5000.0,20261109.0,paired_source_stratified,4.61120128654108,3.28494238761631,5.9623699918267
+llama,korean_test_train_changed,,,4535,,macro_f1,macro_f1,upstream_english,korean,saved_english,korean,-0.0047665430202533,-0.0214797522206763,0.0119430790011926,5000.0,20261110.0,paired_source_stratified,-0.47665430202533,-2.1479752220676303,1.19430790011926
+qwen,both_english_changed,,,4535,,macro_f1,macro_f1,upstream_english,upstream_english,saved_english,saved_english,0.0644472796984407,0.0499382120370179,0.0788686656362321,5000.0,20261106.0,paired_source_stratified,6.44472796984407,4.99382120370179,7.88686656362321
+qwen,saved_train_test_changed,,,4535,,macro_f1,macro_f1,saved_english,upstream_english,saved_english,saved_english,0.0362022497045153,0.0227660711787988,0.0500321522828657,5000.0,20261107.0,paired_source_stratified,3.62022497045153,2.27660711787988,5.00321522828657
+qwen,english_train_changed,,,4535,,macro_f1,macro_f1,upstream_english,saved_english,saved_english,saved_english,0.0068517208890663,-0.0067286659734467,0.0200127921473968,5000.0,20261108.0,paired_source_stratified,0.6851720889066301,-0.67286659734467,2.00127921473968
+qwen,korean_train_test_changed,,,4535,,macro_f1,macro_f1,korean,upstream_english,korean,saved_english,0.0260289137293162,0.0125861155338061,0.0392040567379677,5000.0,20261109.0,paired_source_stratified,2.60289137293162,1.25861155338061,3.92040567379677
+qwen,korean_test_train_changed,,,4535,,macro_f1,macro_f1,upstream_english,korean,saved_english,korean,0.0376829175209421,0.0229123364002724,0.0535116701030163,5000.0,20261110.0,paired_source_stratified,3.7682917520942096,2.29123364002724,5.35116701030163
+gemma,both_english_changed,,,4535,,macro_f1,macro_f1,upstream_english,upstream_english,saved_english,saved_english,0.0671388847789932,0.053391932868226,0.0810317876204376,5000.0,20261106.0,paired_source_stratified,6.71388847789932,5.3391932868226,8.10317876204376
+gemma,saved_train_test_changed,,,4535,,macro_f1,macro_f1,saved_english,upstream_english,saved_english,saved_english,0.0285132781517424,0.015925137000356,0.0413772489253158,5000.0,20261107.0,paired_source_stratified,2.85132781517424,1.5925137000356,4.13772489253158
+gemma,english_train_changed,,,4535,,macro_f1,macro_f1,upstream_english,saved_english,saved_english,saved_english,0.0027802954773336,-0.0094226289656786,0.0153185670915725,5000.0,20261108.0,paired_source_stratified,0.27802954773336,-0.94226289656786,1.53185670915725
+gemma,korean_train_test_changed,,,4535,,macro_f1,macro_f1,korean,upstream_english,korean,saved_english,0.0568657420646918,0.0437484378669093,0.0699419875497238,5000.0,20261109.0,paired_source_stratified,5.68657420646918,4.37484378669093,6.9941987549723805
+gemma,korean_test_train_changed,,,4535,,macro_f1,macro_f1,upstream_english,korean,saved_english,korean,-0.0060846731355177,-0.0222434920511791,0.0095437867405259,5000.0,20261110.0,paired_source_stratified,-0.60846731355177,-2.22434920511791,0.9543786740525899

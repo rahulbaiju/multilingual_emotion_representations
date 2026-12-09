@@ -1,0 +1,3 @@
+Emotion-label readout accuracy from separately fitted within-corpus middle-layer probes, averaged over twelve unchanged cross-language directions for each source. Points and 95% intervals come from the corpus-specific primary cluster bootstrap (5,000 resamples), conditional on selected sources and fitted probes. KEmoFact−CPED intervals independently resample the two corpora and compare non-equivalent harmonised-label tasks.
+
+ALT TEXT: At four corpus-labelled rows, model-coded points with 95% confidence intervals vary by original source corpus. KEmoFact cross-language readouts are substantially higher than CPED; a second panel shows positive KEmoFact–CPED accuracy differences for all three models.

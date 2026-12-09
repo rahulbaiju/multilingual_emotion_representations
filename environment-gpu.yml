@@ -1,0 +1,26 @@
+# EmoLangRep GPU inference environment: Windows RTX 5060 laptop and Linux CUDA hosts.
+# This intentionally does NOT install PyTorch through Conda or generic pip:
+# install the supported CUDA wheel explicitly using the commands below.
+# Do not re-run cloud_env_setup.install_profile() inside Jupyter.
+name: emolang-gpu_26Oct2026_V1
+channels:
+  - conda-forge
+  - nodefaults
+dependencies:
+  - python=3.11
+  - pip
+  - numpy>=1.26,<2
+  - pandas
+  - tqdm
+  - nltk
+  - pillow
+  - ipykernel
+  - python-dotenv
+  # GPU libraries (torch, torchvision) are installed from the PyTorch cu128 index.
+  # Transformers, Accelerate, bitsandbytes, tokenizers and NLLB dependencies
+  # are installed using requirements-gpu-inference.txt AFTER PyTorch.
+  # Required by 005d CPU probes and paired-bootstrap analysis.
+  - scipy
+  - scikit-learn
+  - joblib
+  - threadpoolctl

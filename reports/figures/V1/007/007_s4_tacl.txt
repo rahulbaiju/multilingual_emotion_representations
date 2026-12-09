@@ -1,0 +1,3 @@
+Four-class source-corpus readout accuracy at the model-specific middle sampled layer. Paired points show separately fitted within-language probes and fixed cross-language readouts over the source-held-out evaluation; the dotted 25% reference denotes nominal balanced four-class accuracy. This probe analysis uses a different analytical cohort and metric from the PCA95 geometry in S3.
+
+ALT TEXT: One horizontal panel contains three checkpoint rows. Each row connects a dark within-language circle and an outlined cross-language square, using the same 0–100% axis. A dotted vertical reference marks 25% nominal chance.

@@ -1,0 +1,48 @@
+# Linux/WSL2 CPU environment V5 for multilingual_emotion_representations.
+# Based on the Windows V3 exact package export (Nov 2026) and V4 YAML.
+# Filename: environment-cpu.yml (canonical CPU environment configuration).
+# Intentionally does NOT pin Windows-only build strings or libjpeg-turbo/libtiff.
+# The Linux solver selects Linux-native shared libraries. Do not use the win-64
+# --explicit export to recreate this environment.
+# The constraints below have not been solver-tested on the user's WSL2 system.
+name: emolang-cpu_23Nov2026_V6
+channels:
+  - conda-forge
+  - nodefaults
+dependencies:
+  # Python and numerical stack: pinned high-level package versions.
+  - python=3.11.18
+  - pip=26.2.2
+  - numpy=2.4.6
+  - libblas=*=*openblas
+  - scipy=1.17.1
+  - pandas=2.3.3
+  - pyarrow=26.0.1
+  - openpyxl=3.1.5
+
+  # Imaging and visualisation: Linux packages, not Windows DLL builds.
+  - pillow=12.2.0
+  - matplotlib=3.11.2
+  - seaborn=0.13.2
+  - plotnine=0.15.9
+  - colorspacious=1.1.2
+
+  # Machine learning and dimensionality reduction.
+  - scikit-learn=1.9.1
+  - joblib=1.6.0
+  - threadpoolctl=3.7.0
+  - numba=0.68.1
+  - pacmap=0.8.0
+  - umap-learn=0.5.12
+
+  # NLP and general utilities.
+  - nltk=3.10.4
+  - tqdm=4.70.1
+  - requests=2.34.2
+  - python-dotenv=1.2.4
+  - ruff=0.17.4
+
+  # Jupyter and VS Code kernel.
+  - jupyterlab=4.6.6
+  - notebook=7.6.5
+  - ipykernel=7.4.0

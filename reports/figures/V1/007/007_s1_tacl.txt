@@ -1,0 +1,3 @@
+Directed training-language (rows) to test-language (columns) five-class emotion accuracy at the model-specific middle layer. Scores are held-out source folds; the off-diagonal uses the fixed train-language readout. White diagonal outlines identify within-language conditions. All three panels use one sequential scale beginning at 20% with no cell text; the direction denotes probe deployment, not translation.
+
+ALT TEXT: Three 4-by-4 train-language by test-language emotion accuracy matrices show each model at its middle layer. The colour scale starts at 20%; white diagonal cell borders mark same-language probes. Off-diagonal cells vary across train–test directions and have no number overlays.
