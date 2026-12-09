@@ -1,9 +1,8 @@
-/README.md
-/ENVIRONMENT_SETUP.md
 /environment.yml
 /docs
 /models
 /multilingual_emotion_representations.code-workspace
+/source
 
 # Data
 /data/
